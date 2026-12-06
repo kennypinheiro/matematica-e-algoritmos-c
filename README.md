@@ -59,8 +59,6 @@ Existem diferentes categorias de afirmações declarativas a saber:
 
 ## 📂 Estrutura do Repositório (Em construção...)
 
-A organização do código reflete os módulos de estudo teóricos e práticos:
-
 ```text
 ├── 00_logica_proposicional/        
 │   ├── README.md               
