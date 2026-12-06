@@ -163,8 +163,6 @@ Exemplo: Se um inteiro é simultaneamente quadrado e primo, então é negativo.
 
 ## 📂 Estrutura do Repositório (Em construção...)
 
-A organização do código reflete os módulos de estudo teóricos e práticos:
-
 
 ## 📚 Referência Bibliográfica
 
